@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        .header {
+            width: 100%;
+            background-color: rgb(9, 30, 15);
+            padding: 40px 20px;
+        }
+        input {
+            border: 2px solid green;
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        .section {
+            width: 100%;
+            background-color: rgb(7, 31, 17);
+            padding: 100px 20px;
+             margin-top: 30px;
+
+        }
+    </style>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <div class="header" >
+        <p style="color: green;"><strong>VATHANAK</strong></p>
+        <p style="color: white;"><strong>Business Training & Workshop</strong></p>
+        <h2 style="color: white;"><strong>Registration Form</strong></h2>
+    </div>
+
+    <div style="text-align: left; margin-top: 20px; margin-left: 15%;">
+        <p style="color: darkgreen;"><strong>PERSONAL INFORMATION</strong></p>
+        <p>
+            <label for="fullname">Full Name:</label>
+            <input type="text" name="fullname" id="fullname" placeholder="Input your Full Name">
+        </p>
+        <p>
+            <label for="email">Email Address:</label>
+            <input type="text" name="email" id="email" placeholder="@gmail.com">
+        </p>
+        <p>
+            <label for="phonenumber">Phone Number:</label>
+            <input type="text" name="phonenumber" id="phonenumber" placeholder="Input your Phone Number">
+        </p>
+        <p>
+            <label for="dob-day">Date of Birth:</label>
+            <input type="number" name="dob-day" id="dob-day" placeholder="DD" maxlength="2" style="width: 60px; text-align: center;">
+            /
+            <input type="text" name="dob-month" id="dob-month" placeholder="MM" maxlength="2" style="width: 60px; text-align: center;">
+            /
+            <input type="number" name="dob-year" id="dob-year" placeholder="YYYY" maxlength="4" style="width: 80px; text-align: center;">
+        </p>
+        <p>
+            <label for="address">Address:</label>
+            <input type="text" name="address" id="address " placeholder="Street,city">
+        </p>
+        <p>
+
+        </p>
+    </div>
+    <div class="section">
+        <p style=" color: antiquewhite; margin-left: 0; "><strong>EVENT PREFERENCES</strong></p>
+        <p style="color: white;">
+            Ticket type
+        </p>
+        <input type="radio" name="ticket" id="general">
+        <label for="general" style="color: brown;">General</label>
+
+        <input type="radio" name="ticket" id="family">
+        <label for="family" style="color: brown;">Family</label>
+
+        <input type="radio" name="ticket" id="student">
+        <label for="student" style="color: brown;">Student</label>
+
+        <input type="radio" name="ticket" id="vip">
+        <label for="vip" style="color: brown;">VIP</label>
+        </p>
+        <p>
+            <label for="how" style="color: white; ">Number of Ticket :</label>
+            <input type="number" name="how" id="how">
+        </p>
+        <p>
+            <label for="menthod" style="color: white;">Payment Menthod</label>
+            <select name="menthod" id="menthos"><option value="">Cash</option> <option value="0">online</option></select>
+        </p>
+        <p>
+            <input type="submit" style="background-color: brown;">
+        </p>
+    </div>
+
+</body>
+</html>
